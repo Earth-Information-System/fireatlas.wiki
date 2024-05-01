@@ -8,9 +8,9 @@
 
     Make sure your local is up to date:
     ```bash
-    $ cd <to-your-checked-out-fireatlas_nrt-repo>
-    $ git fetch
-    $ git fetch --tags
+    cd <to-your-checked-out-fireatlas_nrt-repo>
+    git fetch
+    git fetch --tags
     ```
 
     List out the remote repository aliases (you probably only have ones called "origin"):
