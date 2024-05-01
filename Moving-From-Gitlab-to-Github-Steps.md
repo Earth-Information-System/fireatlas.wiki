@@ -2,7 +2,7 @@
 
 0. **Admin**: make sure Gitlab branches `conus-dps` and `primarykeyv2` are protected so no one can push to them ✅ 
 
-0. **Admin**: turn off mirroring push in Gitlab repository
+0. **Admin**: turn off mirroring push in Gitlab repository ✅ 
 
 0. **Everyone**: run these steps in the places where you've checked out your code:
 
