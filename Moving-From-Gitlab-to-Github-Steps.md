@@ -25,7 +25,7 @@
     git remote set-url origin https://github.com/Earth-Information-System/fireatlas.git
     ```
 
-    Double check your work:
+    Double check your work to make sure remote origin is updated:
     ```bash
     $ git remote -v
     origin  https://github.com/Earth-Information-System/fireatlas.git (fetch)
