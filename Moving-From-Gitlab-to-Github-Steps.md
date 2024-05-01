@@ -34,4 +34,4 @@
 
 0. **Admin**: after everyone has moved over then archive the repo
 
-0. **Admin**: then start async migrating issues over from Gitlab to Github
+0. **Admin**: then start async migrating issues and the single PR from Gitlab to Github
