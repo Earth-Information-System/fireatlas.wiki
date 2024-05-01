@@ -1,6 +1,6 @@
 0. **Admin**: check that the latest commit on Gitlab is on Github ✅ 
 
-0. **Admin**: make sure Gitlab branches `conus-dps` and `primarykeyv2` are protected so no one can push to them
+0. **Admin**: make sure Gitlab branches `conus-dps` and `primarykeyv2` are protected so no one can push to them ✅ 
 
 0. **Admin**: turn off mirroring push in Gitlab repository
 
