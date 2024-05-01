@@ -13,24 +13,24 @@
     $ git fetch --tags
     ```
 
-List out the remote repository aliases (you probably only have ones called "origin"):
-```bash
-$ git remote -v
-origin  https://repo.maap-project.org/gcorradini/fireatlas_nrt.git (fetch)
-origin  https://repo.maap-project.org/gcorradini/fireatlas_nrt.git (push)
-```
+    List out the remote repository aliases (you probably only have ones called "origin"):
+    ```bash
+    $ git remote -v
+    origin  https://repo.maap-project.org/gcorradini/fireatlas_nrt.git (fetch)
+    origin  https://repo.maap-project.org/gcorradini/fireatlas_nrt.git (push)
+    ```
 
-Now swap out that "origin" remote URL:
-```bash
-git remote set-url origin https://github.com/Earth-Information-System/fireatlas.git
-```
+    Now swap out that "origin" remote URL:
+    ```bash
+    git remote set-url origin https://github.com/Earth-Information-System/fireatlas.git
+    ```
 
-Double check your work:
-```bash
-$ git remote -v
-origin  https://github.com/Earth-Information-System/fireatlas.git (fetch)
-origin  https://github.com/Earth-Information-System/fireatlas.git (push)
-```
+    Double check your work:
+    ```bash
+    $ git remote -v
+    origin  https://github.com/Earth-Information-System/fireatlas.git (fetch)
+    origin  https://github.com/Earth-Information-System/fireatlas.git (push)
+    ```
 
 0. **Admin**: after everyone has moved over then archive the repo
 
