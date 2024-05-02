@@ -22,7 +22,7 @@
 
     Now swap out that "origin" remote URL:
     ```bash
-    git remote set-url origin https://github.com/Earth-Information-System/fireatlas.git
+    git remote set-url origin git@github.com:Earth-Information-System/fireatlas.git
     ```
 
     Double check your work to make sure remote origin is updated:
